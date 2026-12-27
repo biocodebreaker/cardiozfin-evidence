@@ -125,10 +125,11 @@ The practical first milestone is:
 2. ontology-filtered cardiovascular evidence table;
 3. typed evidence graph;
 4. transparent retrieval baseline;
-5. calibrated abstention output;
-6. evaluation notebook or report;
-7. one citation-complete candidate-gene table;
-8. one example where the system correctly abstains.
+5. retrieval ablation across lexical, structured, and hybrid rankers;
+6. calibrated abstention output;
+7. evaluation notebook or report;
+8. one citation-complete candidate-gene table;
+9. one example where the system correctly abstains.
 
 Only measured results should be reported in an application. The completed work can be described as a computational feasibility pilot, not as completed multimodal foundation-model training or experimental validation.
 
@@ -156,9 +157,10 @@ only the following slice:
 - the filtered table contains 1,041 records, 273 genes, and 280 publications;
 - a transparent BM25 baseline produces source-linked candidate output for a declared query;
 - publication-disjoint proxy evaluation and regularized Platt calibration produce an abstention report;
-- a row-level typed provenance graph and five citation-complete evidence cards are generated for the declared query `heart abnormal`.
+- a row-level typed provenance graph and five citation-complete evidence cards are generated for the declared query `heart abnormal`;
+- a publication-disjoint retrieval ablation compares BM25, structured overlap, and a declared hybrid, with the measured hybrid result documented as non-superior on this snapshot.
 
-The evidence table and retrieval baseline are not a typed graph, multimodal model,
+The evidence table, retrieval ablation, and baseline are not a multimodal model,
 causal inference system, or experimental validation. The calibration report
 estimates retrieval correctness on its generated benchmark; it does not estimate
 probability of biological truth. Any application statement must preserve this

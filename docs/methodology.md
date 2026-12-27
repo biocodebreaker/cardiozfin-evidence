@@ -24,7 +24,26 @@ contains source-record, publication, and figure URLs for every candidate. The
 `support_score` is an interpretable evidence-density heuristic; it is not a
 calibrated probability.
 
-## 3. Calibration and abstention
+## 3. Retrieval ablation
+
+`scripts/evaluate_ablation.py` compares three transparent methods on the same
+publication-disjoint split: the existing BM25 baseline, exact token overlap over
+anatomy and phenotype fields, and a declared hybrid. The hybrid combines min-max
+normalized BM25 (0.60), structured overlap (0.25), and source diversity (0.15);
+source diversity counts publication and figure presence plus capped contextual
+links. All methods aggregate the top three row scores per gene.
+
+On the current 1,041-row snapshot, BM25 reaches Recall@10 0.500 and MRR 0.179
+across 20 evaluable queries; structured retrieval reaches Recall@10 0.409 and MRR
+0.201 across 22; and the initial hybrid reaches Recall@10 0.381 and MRR 0.131
+across 21. Recall@50 is 1.000 for each method. These results do not support
+claiming that the hybrid improves retrieval, and the different evaluable-query
+counts are reported rather than hidden.
+
+This ablation measures held-out ZFIN edge recovery only. It does not validate
+causal biology, calibration, or experimental utility.
+
+## 4. Calibration and abstention
 
 `scripts/evaluate_baseline.py` uses a deterministic SHA-256 publication split:
 60% training, 20% calibration, and 20% test. It fits regularized Platt
@@ -34,7 +53,7 @@ Genes absent from the training index are treated as out-of-distribution rather
 than biological negatives. The resulting abstention examples and metrics are
 written to `reports/baseline_evaluation.json`.
 
-## 4. Reproduction
+## 5. Reproduction
 
 ```bash
 PYTHONPATH=src python3 scripts/build_evidence_table.py \
@@ -57,9 +76,13 @@ PYTHONPATH=src python3 scripts/run_retrieval.py \
 PYTHONPATH=src python3 scripts/evaluate_baseline.py \
   --evidence reports/cardiovascular_evidence.tsv \
   --output reports/baseline_evaluation.json
+
+PYTHONPATH=src python3 scripts/evaluate_ablation.py \
+  --evidence reports/cardiovascular_evidence.tsv \
+  --output reports/retrieval_ablation.json
 ```
 
-## 5. Interpretation boundary
+## 6. Interpretation boundary
 
 The current evaluation is a publication-disjoint edge-recovery proxy. It does
 not establish causal biology, calibrated probability of disease, multimodal
@@ -67,7 +90,7 @@ representation quality, or experimental validity. Those require the missing
 experimental labels, image/video access, and collaboration protocol described
 in `RESEARCH_PLAN.md`.
 
-## 6. Typed evidence graph and cards
+## 7. Typed evidence graph and cards
 
 `scripts/build_evidence_graph.py` constructs a row-level graph with typed nodes
 for genes, evidence records, phenotypes, anatomy terms, fish, publications,

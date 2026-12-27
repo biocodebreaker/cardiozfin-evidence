@@ -9,7 +9,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from cardiozfin.retrieval import rank_candidates
+from cardiozfin.retrieval import RETRIEVAL_METHODS, rank_candidates
 
 
 def read_records(path: Path) -> list[dict[str, str]]:
@@ -22,10 +22,13 @@ def main() -> int:
     parser.add_argument("--evidence", type=Path, required=True)
     parser.add_argument("--query", required=True)
     parser.add_argument("--limit", type=int, default=25)
+    parser.add_argument("--method", choices=RETRIEVAL_METHODS, default="bm25")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--summary", type=Path, required=True)
     arguments = parser.parse_args()
-    candidates = rank_candidates(read_records(arguments.evidence), arguments.query, arguments.limit)
+    candidates = rank_candidates(
+        read_records(arguments.evidence), arguments.query, arguments.limit, arguments.method
+    )
     columns = [
         "rank", "gene_id", "gene_symbol", "retrieval_score", "support_score", "decision",
         "evidence_row_count", "publication_count", "figure_count", "context_count",
@@ -52,7 +55,8 @@ def main() -> int:
     summary = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "query": arguments.query,
-        "retriever": "BM25 over ontology-filtered evidence_text; gene aggregation is top-three score sum",
+        "retriever": arguments.method,
+        "retriever_definition": "BM25 over evidence_text, structured exact field overlap, or declared hybrid fusion; gene aggregation is top-three score sum",
         "candidate_count": len(candidates), "output": str(arguments.output),
         "caveat": "support_score is an uncalibrated evidence-support heuristic; it is not a probability of biological truth",
     }

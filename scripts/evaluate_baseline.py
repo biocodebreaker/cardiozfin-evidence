@@ -5,40 +5,18 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import math
 from datetime import datetime, timezone
 from pathlib import Path
 
+from cardiozfin.evaluation import query_for, split_records
 from cardiozfin.retrieval import Candidate, rank_candidates
 
 
 def read_records(path: Path) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
-
-
-def publication_bucket(publication_id: str, seed: int) -> float:
-    digest = hashlib.sha256(f"{seed}:{publication_id}".encode("utf-8")).hexdigest()
-    return int(digest[:8], 16) / 0x100000000
-
-
-def split_records(records: list[dict[str, str]], seed: int) -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
-    train: list[dict[str, str]] = []
-    calibration: list[dict[str, str]] = []
-    test: list[dict[str, str]] = []
-    for record in records:
-        publication_id = record["publication_id"] or f"missing:{record['record_id']}"
-        bucket = publication_bucket(publication_id, seed)
-        (train if bucket < 0.6 else calibration if bucket < 0.8 else test).append(record)
-    return train, calibration, test
-
-
-def query_for(record: dict[str, str]) -> str:
-    return " ".join(value for value in (
-        record["anatomy_subterm_name"], record["phenotype_keyword_name"], record["phenotype_tag"]
-    ) if value)
 
 
 def retrieve(record: dict[str, str], index: list[dict[str, str]]) -> tuple[list[Candidate], int | None]:

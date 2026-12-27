@@ -9,6 +9,7 @@ The first milestone creates a provenance-preserving local snapshot of the offici
 - Step 1: ZFIN report configuration and sequential snapshot downloader.
 - Step 2: ontology-filtered cardiovascular evidence table, transparent BM25 baseline, and publication-disjoint abstention evaluation.
 - Step 3: typed provenance graph and citation-complete evidence cards.
+- Step 4: publication-disjoint ablation of BM25, structured, and hybrid retrieval.
 - Research plan: available in `RESEARCH_PLAN.md`.
 - Raw ZFIN reports: intentionally not committed because they are large and ZFIN controls their distribution and update schedule.
 
@@ -30,11 +31,11 @@ ZFIN image files are not mirrored by this project. The initial pipeline stores f
 
 ## Implemented research slice
 
-The current pilot produces an ontology-filtered evidence table, typed provenance graph, citation-complete evidence cards, ranked candidate genes, and a publication-disjoint calibration report. Reproduce it with the commands in `docs/methodology.md`. Its scores are retrieval and evidence-support measurements, not claims of causal biological truth.
+The current pilot produces an ontology-filtered evidence table, typed provenance graph, citation-complete evidence cards, ranked candidate genes, a publication-disjoint calibration report, and a reproducible retrieval ablation. Reproduce it with the commands in `docs/methodology.md`. Its scores are retrieval and evidence-support measurements, not claims of causal biological truth.
 
 ## Planned research slice
 
-The next research target is a typed evidence graph, stronger retrieval baselines, and multimodal evidence integration with experimentally defined validation. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
+The next research target is multimodal evidence integration with experimentally defined validation. The retrieval ablation is a measurement, not evidence that the hybrid ranker is superior. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
 
 ## License
 

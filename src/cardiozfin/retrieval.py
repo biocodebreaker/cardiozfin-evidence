@@ -1,4 +1,4 @@
-"""Transparent BM25 and evidence-diversity ranking over evidence records."""
+"""Transparent lexical and structured ranking over evidence records."""
 
 from __future__ import annotations
 
@@ -7,6 +7,14 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 
 from .evidence import tokenize
+
+
+RETRIEVAL_METHODS = ("bm25", "structured", "hybrid")
+HYBRID_WEIGHTS = {
+    "bm25": 0.60,
+    "structured": 0.25,
+    "diversity": 0.15,
+}
 
 
 @dataclass(frozen=True)
@@ -58,10 +66,72 @@ class BM25:
         return scores
 
 
-def rank_candidates(records: list[dict[str, str]], query: str, limit: int = 25) -> list[Candidate]:
+def _structured_record_score(record: dict[str, str], query_tokens: set[str]) -> float:
+    fields = (
+        record.get("anatomy_subterm_name", ""),
+        record.get("anatomy_term_name", ""),
+        record.get("anatomy_superterm_name", ""),
+        record.get("phenotype_keyword_name", ""),
+        record.get("phenotype_tag", ""),
+    )
+    structured_tokens = set(token for field in fields for token in tokenize(field))
+    if not query_tokens or not structured_tokens:
+        return 0.0
+    return len(query_tokens & structured_tokens) / len(query_tokens)
+
+
+def _minmax(values: list[float]) -> list[float]:
+    if not values:
+        return []
+    lower, upper = min(values), max(values)
+    if upper <= lower:
+        return [1.0 if upper > 0 else 0.0 for _ in values]
+    return [(value - lower) / (upper - lower) for value in values]
+
+
+def _record_scores(records: list[dict[str, str]], query: str, method: str) -> list[float]:
+    if method not in RETRIEVAL_METHODS:
+        raise ValueError(f"unknown retrieval method: {method}")
+    bm25_scores = BM25(records).scores(query)
+    if method == "bm25":
+        return bm25_scores
+    query_tokens = set(tokenize(query))
+    structured_scores = [
+        _structured_record_score(record, query_tokens) for record in records
+    ]
+    if method == "structured":
+        return structured_scores
+    normalized_bm25 = _minmax(bm25_scores)
+    diversity_scores = [
+        min(
+            1.0,
+            (
+                (1 if record.get("publication_id") else 0)
+                + (1 if record.get("figure_id") else 0)
+                + min(int(record.get("source_context_count", "0") or 0), 2) / 2
+            ) / 3,
+        )
+        for record in records
+    ]
+    return [
+        HYBRID_WEIGHTS["bm25"] * lexical
+        + HYBRID_WEIGHTS["structured"] * structured
+        + HYBRID_WEIGHTS["diversity"] * diversity
+        for lexical, structured, diversity in zip(
+            normalized_bm25, structured_scores, diversity_scores
+        )
+    ]
+
+
+def rank_candidates(
+    records: list[dict[str, str]],
+    query: str,
+    limit: int = 25,
+    method: str = "bm25",
+) -> list[Candidate]:
     if not records:
         return []
-    scores = BM25(records).scores(query)
+    scores = _record_scores(records, query, method)
     grouped: dict[str, list[tuple[float, dict[str, str]]]] = defaultdict(list)
     for score, record in zip(scores, records):
         grouped[record["gene_id"]].append((score, record))
