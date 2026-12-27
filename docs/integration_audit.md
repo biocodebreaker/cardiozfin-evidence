@@ -6,6 +6,17 @@ row-level provenance graph and citation cards while adding a separate
 gene-to-phenotype benchmark. It does not copy external images or import
 unverified external metrics.
 
+## Comparison-material provenance
+
+The user identifies Wajo.ai as the AI tool that produced the comparison
+research plan and repository reviewed for this integration. This attribution is
+recorded as user-provided provenance, not as an independently verified claim
+about the tool's internal generation process. The reviewed comparison
+repository was `biocodebreaker/zfin-cardio-audit` at commit
+`cbc880331b33c2b337cb5c7b9f3a46d6cd9d3ed1`; the supplied DOCX was recorded during review with SHA-256
+`1f64e0b1a247951aa01fc0bb2ee3c994be913ee3017b5905`. Only methodological ideas were considered, and no
+comparison-repository image bytes or unverified headline metrics were imported.
+
 ## Scope
 
 `scripts/build_cardiovascular_audit.py` reads the local ZFIN
