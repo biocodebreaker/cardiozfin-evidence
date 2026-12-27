@@ -1,0 +1,26 @@
+[
+  {
+    "name": "phenotype_of_zebrafish_genes",
+    "filename": "phenoGeneCleanData_fish.txt",
+    "url": "https://zfin.org/downloads/phenoGeneCleanData_fish.txt",
+    "description": "Gene-level phenotype annotations with fish, stage, publication, and figure identifiers."
+  },
+  {
+    "name": "fish_figure_relation",
+    "filename": "genofig_fish.txt",
+    "url": "https://zfin.org/downloads/genofig_fish.txt",
+    "description": "Relations between fish records and figures."
+  },
+  {
+    "name": "human_disease_models",
+    "filename": "fish_model_disease.txt",
+    "url": "https://zfin.org/downloads/fish_model_disease.txt",
+    "description": "Zebrafish human-disease model annotations."
+  },
+  {
+    "name": "crispr_reagents",
+    "filename": "CRISPR.txt",
+    "url": "https://zfin.org/downloads/CRISPR.txt",
+    "description": "ZFIN CRISPR reagent and target records."
+  }
+]

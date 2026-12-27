@@ -1,0 +1,35 @@
+# CardioZFIN Evidence
+
+CardioZFIN Evidence is a reproducible pilot for evidence-grounded retrieval of zebrafish genes associated with cardiovascular phenotypes.
+
+The first milestone creates a provenance-preserving local snapshot of the official ZFIN reports needed for gene, phenotype, anatomy, figure, publication, human-disease, and CRISPR evidence integration. The research plan defines the next retrieval, calibration, and abstention milestones.
+
+## Status
+
+- Step 1: ZFIN report configuration and sequential snapshot downloader.
+- Research plan: available in `RESEARCH_PLAN.md`.
+- Raw ZFIN reports: intentionally not committed because they are large and ZFIN controls their distribution and update schedule.
+
+## Reproduce the snapshot
+
+```bash
+python -m venv .venv
+.venv/bin/pip install -e .
+.venv/bin/cardiozfin-snapshot --config config/zfin_reports.json --output data/raw --manifest data/raw/manifest.json
+```
+
+The downloader processes one report at a time, writes through a temporary file, computes SHA-256 checksums, and records the UTC retrieval time and source URL in the manifest. Re-running the command preserves existing files unless `--force` is supplied.
+
+## Data and provenance
+
+ZFIN reports are tab-delimited and are updated daily. The exact source endpoints and the provenance policy are documented in `config/zfin_reports.json` and `docs/data-provenance.md`. The manifest produced by the snapshot command is the authoritative record of the local input state.
+
+ZFIN image files are not mirrored by this project. The initial pipeline stores figure and image identifiers and source links only; any later visual processing must use material whose reuse rights are documented.
+
+## Planned research slice
+
+The short-term research target is a cardiovascular evidence graph and retrieval baseline that returns candidate genes together with source-linked evidence and a calibrated `supported`, `suggestive`, or `abstain` decision. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
+
+## License
+
+The code and documentation in this repository are released under the MIT License. ZFIN data remain subject to ZFIN's own terms and provenance requirements.

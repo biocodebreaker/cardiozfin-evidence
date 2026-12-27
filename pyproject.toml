@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardiozfin-evidence"
+version = "0.1.0"
+description = "Reproducible provenance-preserving ZFIN evidence retrieval pilot"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "biocodebreaker" }]
+dependencies = []
+
+[project.scripts]
+cardiozfin-snapshot = "cardiozfin.snapshot:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

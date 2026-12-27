@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "CardioZFIN Evidence"
+message: "If you use this software, please cite the repository and the underlying ZFIN resource."
+type: software
+authors:
+  - name: "biocodebreaker"
+repository-code: "https://github.com/biocodebreaker/cardiozfin-evidence"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-27

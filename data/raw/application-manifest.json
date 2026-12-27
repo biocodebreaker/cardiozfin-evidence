@@ -1,0 +1,44 @@
+{
+  "config": "config/zfin_reports_application_snapshot.json",
+  "reports": [
+    {
+      "bytes": 45390354,
+      "description": "Gene-level phenotype annotations with fish, stage, publication, and figure identifiers.",
+      "filename": "phenoGeneCleanData_fish.txt",
+      "name": "phenotype_of_zebrafish_genes",
+      "sha256": "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0",
+      "status": "existing",
+      "url": "https://zfin.org/downloads/phenoGeneCleanData_fish.txt"
+    },
+    {
+      "bytes": 3102012,
+      "description": "Relations between fish records and figures.",
+      "filename": "genofig_fish.txt",
+      "name": "fish_figure_relation",
+      "sha256": "bb7f62cb993ab2c3bde2334c13b19c50bdbab8261a20b3e0065ced00affeb920",
+      "status": "downloaded",
+      "url": "https://zfin.org/downloads/genofig_fish.txt"
+    },
+    {
+      "bytes": 426249,
+      "description": "Zebrafish human-disease model annotations.",
+      "filename": "fish_model_disease.txt",
+      "name": "human_disease_models",
+      "sha256": "fc7ec56452c1373b92d35545a996b445ce201b4e396bcd82b5dc52fe7aba256c",
+      "status": "downloaded",
+      "url": "https://zfin.org/downloads/fish_model_disease.txt"
+    },
+    {
+      "bytes": 2551766,
+      "description": "ZFIN CRISPR reagent and target records.",
+      "filename": "CRISPR.txt",
+      "name": "crispr_reagents",
+      "sha256": "e3c9583d158bdc48254abdf1725bee5c055c6c9c023c91d84fba60d3e22310bf",
+      "status": "downloaded",
+      "url": "https://zfin.org/downloads/CRISPR.txt"
+    }
+  ],
+  "retrieved_at_utc": "2026-12-27T18:44:37.845312Z",
+  "schema_version": "1.0",
+  "source": "ZFIN"
+}

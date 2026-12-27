@@ -1,0 +1,56 @@
+[
+  {
+    "name": "phenotype_of_zebrafish_genes",
+    "filename": "phenoGeneCleanData_fish.txt",
+    "url": "https://zfin.org/downloads/phenoGeneCleanData_fish.txt",
+    "description": "Gene-level phenotype annotations with fish, stage, publication, and figure identifiers."
+  },
+  {
+    "name": "fish_with_abnormal_and_normal_phenotypes",
+    "filename": "phenotype_fish.txt",
+    "url": "https://zfin.org/downloads/phenotype_fish.txt",
+    "description": "Fish-level abnormal and normal phenotype annotations."
+  },
+  {
+    "name": "fish_figure_relation",
+    "filename": "genofig_fish.txt",
+    "url": "https://zfin.org/downloads/genofig_fish.txt",
+    "description": "Relations between fish records and figures."
+  },
+  {
+    "name": "gene_expression_phenotypes",
+    "filename": "gene_expression_phenotype.txt",
+    "url": "https://zfin.org/downloads/gene_expression_phenotype.txt",
+    "description": "Gene-expression phenotype annotations with anatomy, stage, fish, figure, and publication identifiers."
+  },
+  {
+    "name": "gene_expression_by_stage_anatomy",
+    "filename": "xpat_stage_anatomy.txt",
+    "url": "https://zfin.org/downloads/xpat_stage_anatomy.txt",
+    "description": "Gene-expression results by developmental stage and anatomy term."
+  },
+  {
+    "name": "zfin_bibliography",
+    "filename": "zfinpubs.txt",
+    "url": "https://zfin.org/downloads/zfinpubs.txt",
+    "description": "ZFIN publication bibliography with PubMed identifiers where available."
+  },
+  {
+    "name": "human_disease_models",
+    "filename": "fish_model_disease.txt",
+    "url": "https://zfin.org/downloads/fish_model_disease.txt",
+    "description": "Zebrafish human-disease model annotations."
+  },
+  {
+    "name": "crispr_reagents",
+    "filename": "CRISPR.txt",
+    "url": "https://zfin.org/downloads/CRISPR.txt",
+    "description": "ZFIN CRISPR reagent and target records."
+  },
+  {
+    "name": "human_zebrafish_orthology",
+    "filename": "human_orthos.txt",
+    "url": "https://zfin.org/downloads/human_orthos.txt",
+    "description": "Manually curated human–zebrafish orthology records."
+  }
+]

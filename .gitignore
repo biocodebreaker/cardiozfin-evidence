@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/*manifest*.json
+data/processed/*
+!data/processed/.gitkeep
+reports/*
+!reports/.gitkeep
+*.part
