@@ -69,6 +69,7 @@ class EvidenceGraph:
             "graph_type": "typed_zfin_provenance_graph",
             "nodes": nodes,
             "edges": edges,
+            "source_report_hashes": dict(sorted(self.report_hashes.items())),
             "summary": {
                 "node_count": len(nodes),
                 "edge_count": len(edges),

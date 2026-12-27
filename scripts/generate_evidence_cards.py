@@ -51,6 +51,7 @@ def main() -> int:
     for row in evidence:
         evidence_by_gene.setdefault(row["gene_id"], []).append(row)
     edges_by_record: dict[str, list[str]] = {}
+    edge_by_id = {edge["id"]: edge for edge in graph["edges"]}
     for edge in graph["edges"]:
         for endpoint in (edge["source"], edge["target"]):
             if endpoint.startswith("evidence_record:"):
@@ -76,6 +77,11 @@ def main() -> int:
                     "record_sha256": row["record_sha256"],
                     "graph_node": record_node,
                     "graph_edges": sorted(edges_by_record.get(record_node, [])),
+                    "source_report_sha256": sorted({
+                        edge_by_id[edge_id]["provenance"]["source_sha256"]
+                        for edge_id in edges_by_record.get(record_node, [])
+                        if edge_by_id[edge_id]["provenance"]["source_sha256"]
+                    }),
                 },
             })
         cards.append({
@@ -103,7 +109,10 @@ def main() -> int:
         "generated_at_utc": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "code_commit": git_commit(),
         "query": arguments.query,
-        "graph": {"path": str(arguments.graph), "summary": graph["summary"]},
+        "graph": {
+            "path": str(arguments.graph), "summary": graph["summary"],
+            "source_report_hashes": graph["source_report_hashes"],
+        },
         "cards": cards,
         "interpretation_boundary": "Cards summarize curated ZFIN annotations. They do not establish causality or experimental validation; all retrieval decisions remain heuristic until calibrated per query distribution.",
     }
