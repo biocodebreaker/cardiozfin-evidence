@@ -158,12 +158,17 @@ only the following slice:
 - a transparent BM25 baseline produces source-linked candidate output for a declared query;
 - publication-disjoint proxy evaluation and regularized Platt calibration produce an abstention report;
 - a row-level typed provenance graph and five citation-complete evidence cards are generated for the declared query `heart abnormal`;
-- a publication-disjoint retrieval ablation compares BM25, structured overlap, and a declared hybrid, with the measured hybrid result documented as non-superior on this snapshot.
+- a publication-disjoint retrieval ablation compares BM25, structured overlap, and a declared hybrid, with the measured hybrid result documented as non-superior on this snapshot;
+- a full local cardiovascular audit scans both anatomy slots in the gene-level report and produces a rarity profile, source-record edge table, and gene-to-phenotype benchmark;
+- the gene-to-phenotype benchmark uses deterministic gene-stratified splits, train-only popularity support, unseen-label accounting, per-rarity metrics, publication-overlap diagnostics, and a perturbed-label negative control;
+- a metadata-only figure manifest records ZFIN figure links and rights status without downloading or redistributing image bytes;
 - a modality and validation audit defines the boundary between the ML workflow, biological review, visual-data permissions, and prospective CRISPR/live-imaging validation.
 
-The evidence table, retrieval ablation, and baseline are not a multimodal model,
-causal inference system, or experimental validation. The calibration report
-estimates retrieval correctness on its generated benchmark; it does not estimate
+The evidence table, retrieval ablation, popularity benchmark, and baseline are
+not a multimodal model, causal inference system, or experimental validation. The
+new gene-level split is not publication-disjoint: its measured publication
+overlap is reported rather than hidden. The calibration reports estimate
+retrieval or label recoverability on declared benchmarks; they do not estimate
 probability of biological truth. Any application statement must preserve this
 boundary and identify the snapshot manifest, code commit, query, split, and
 reported metrics.

@@ -82,7 +82,37 @@ PYTHONPATH=src python3 scripts/evaluate_ablation.py \
   --output reports/retrieval_ablation.json
 ```
 
-## 6. Interpretation boundary
+For the integrated gene-to-phenotype audit and metadata-only visual manifest:
+
+```bash
+PYTHONPATH=src python3 scripts/build_cardiovascular_audit.py \
+  --phenotype data/raw/phenoGeneCleanData_fish.txt \
+  --anatomy-items data/raw/anatomy_item.txt \
+  --anatomy-relationships data/raw/anatomy_relationship.txt \
+  --ontology config/cardiovascular_ontology.json \
+  --edges reports/cardiovascular_gene_phenotype_edges.tsv \
+  --rarity reports/phenotype_rarity_profile.tsv \
+  --benchmark reports/gene_phenotype_benchmark.json
+
+PYTHONPATH=src:. python3 scripts/build_image_manifest.py \
+  --edges reports/cardiovascular_gene_phenotype_edges.tsv \
+  --fish-figure data/raw/genofig_fish.txt \
+  --output reports/zfin_figure_manifest.tsv
+```
+
+## 6. Integrated rarity and leakage audit
+
+The integrated audit is deliberately separate from record-to-gene retrieval. It
+uses a deterministic gene-level split, computes label popularity from training
+genes only, reports unseen test labels, stratifies results by rarity, and measures
+publication overlap across the gene split. See `docs/integration_audit.md` and
+`reports/gene_phenotype_benchmark.json`.
+
+The visual manifest is metadata-only. No image bytes are downloaded or committed,
+and `rights_status` remains unverified until a future source-specific permission
+review is complete.
+
+## 7. Interpretation boundary
 
 The current evaluation is a publication-disjoint edge-recovery proxy. It does
 not establish causal biology, calibrated probability of disease, multimodal
@@ -90,7 +120,7 @@ representation quality, or experimental validity. Those require the missing
 experimental labels, image/video access, and collaboration protocol described
 in `RESEARCH_PLAN.md`.
 
-## 7. Typed evidence graph and cards
+## 8. Typed evidence graph and cards
 
 `scripts/build_evidence_graph.py` constructs a row-level graph with typed nodes
 for genes, evidence records, phenotypes, anatomy terms, fish, publications,

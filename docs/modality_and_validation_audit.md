@@ -86,7 +86,16 @@ The first defensible experimental milestone is not a claim of discovery. It is
 an end-to-end demonstration that one prediction can be traced from source data
 through retrieval and uncertainty estimation to a pre-specified biological test.
 
-## 6. Immediate implementation priorities
+## 6. Integrated implementation status
+
+The repository now includes a deterministic cardiovascular rarity audit, a
+gene-to-phenotype popularity baseline with train-only label support, explicit
+publication-overlap diagnostics, a perturbed-label negative control, and a
+metadata-only fish-figure manifest. These additions are documented in
+`docs/integration_audit.md`. They strengthen the structured-data foundation but
+do not constitute multimodal training or experimental validation.
+
+## 7. Immediate implementation priorities
 
 1. Snapshot genotype and expression metadata without copying restricted visual
    assets.

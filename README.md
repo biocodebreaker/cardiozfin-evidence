@@ -11,6 +11,7 @@ The first milestone creates a provenance-preserving local snapshot of the offici
 - Step 3: typed provenance graph and citation-complete evidence cards.
 - Step 4: publication-disjoint ablation of BM25, structured, and hybrid retrieval.
 - Step 5: modality and experimental-validation audit for the ML and biology workflows.
+- Step 6: full local cardiovascular rarity audit, gene-to-phenotype benchmark, leakage diagnostics, and metadata-only figure manifest.
 - Research plan: available in `RESEARCH_PLAN.md`.
 - Raw ZFIN reports: intentionally not committed because they are large and ZFIN controls their distribution and update schedule.
 
@@ -32,11 +33,11 @@ ZFIN image files are not mirrored by this project. The initial pipeline stores f
 
 ## Implemented research slice
 
-The current pilot produces an ontology-filtered evidence table, typed provenance graph, citation-complete evidence cards, ranked candidate genes, a publication-disjoint calibration report, and a reproducible retrieval ablation. Reproduce it with the commands in `docs/methodology.md`. Its scores are retrieval and evidence-support measurements, not claims of causal biological truth.
+The current pilot produces an ontology-filtered evidence table, typed provenance graph, citation-complete evidence cards, ranked candidate genes, a publication-disjoint calibration report, a reproducible retrieval ablation, and a separate gene-to-phenotype rarity benchmark. Reproduce it with the commands in `docs/methodology.md`. Its scores are retrieval and evidence-support measurements, not claims of causal biological truth.
 
 ## Planned research slice
 
-The next research target is multimodal evidence integration with experimentally defined validation. The modality and validation boundary is documented in `docs/modality_and_validation_audit.md`. The retrieval ablation is a measurement, not evidence that the hybrid ranker is superior. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
+The next research target is multimodal evidence integration with experimentally defined validation. The modality and validation boundary is documented in `docs/modality_and_validation_audit.md`; the integrated rarity and leakage audit is documented in `docs/integration_audit.md`. The retrieval ablation and popularity benchmark are measurements, not evidence that a model is biologically correct or that the hybrid ranker is superior. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
 
 ## License
 

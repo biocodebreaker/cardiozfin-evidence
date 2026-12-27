@@ -23,3 +23,7 @@ reports/*
 !reports/evidence_graph.json
 !reports/evidence_cards_heart_abnormal.json
 !reports/retrieval_ablation.json
+!reports/cardiovascular_gene_phenotype_edges.tsv
+!reports/phenotype_rarity_profile.tsv
+!reports/gene_phenotype_benchmark.json
+!reports/zfin_figure_manifest.tsv
