@@ -1,0 +1,57 @@
+{
+  "calibration": {
+    "method": "platt_logistic",
+    "offset": -5.241273024069157,
+    "samples": 220,
+    "scale": 0.3628476901169709,
+    "support_threshold": 1.0,
+    "target_risk": 0.2
+  },
+  "generated_at_utc": "2026-12-27T19:32:52.734405Z",
+  "limitations": [
+    "This is publication-disjoint edge-recovery proxy evaluation, not experimental validation.",
+    "Unrecoverable genes are treated as out-of-distribution and are not converted into biological negatives.",
+    "Calibration estimates top-ranked retrieval correctness under this generated benchmark, not probability of biological truth."
+  ],
+  "retrieval": {
+    "evaluable_test_queries": 20,
+    "mrr": 0.17878200696258773,
+    "recall_at_10": 0.5,
+    "recall_at_50": 1.0,
+    "unrecoverable_or_ood_queries": 190
+  },
+  "split": {
+    "algorithm": "SHA-256 publication bucket; train < 0.60, calibration < 0.80, test otherwise",
+    "calibration_rows": 220,
+    "seed": 20261227,
+    "test_rows": 210,
+    "train_rows": 611
+  },
+  "uncertainty": {
+    "abstention_examples": [
+      {
+        "decision": "abstain",
+        "query": "vasculature increased diameter abnormal",
+        "reason": "target gene absent from training index",
+        "target_gene_id": "ZDB-GENE-040718-62"
+      },
+      {
+        "decision": "abstain",
+        "query": "hyaloid vessel increased distribution abnormal",
+        "reason": "target gene absent from training index",
+        "target_gene_id": "ZDB-GENE-040718-62"
+      },
+      {
+        "decision": "abstain",
+        "query": "hyaloid vessel increased diameter abnormal",
+        "reason": "target gene absent from training index",
+        "target_gene_id": "ZDB-GENE-040718-62"
+      }
+    ],
+    "brier_score": 0.00034217589371289943,
+    "citation_complete_fraction": 1.0,
+    "expected_calibration_error": 0.018478478781309367,
+    "selective_accuracy": null,
+    "supported_queries": 0
+  }
+}

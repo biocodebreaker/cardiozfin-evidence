@@ -1,0 +1,8 @@
+{
+  "candidate_count": 25,
+  "caveat": "support_score is an uncalibrated evidence-support heuristic; it is not a probability of biological truth",
+  "generated_at_utc": "2026-12-27T19:32:49.351735Z",
+  "output": "reports/candidate_genes_heart_abnormal.tsv",
+  "query": "heart abnormal",
+  "retriever": "BM25 over ontology-filtered evidence_text; gene aggregation is top-three score sum"
+}

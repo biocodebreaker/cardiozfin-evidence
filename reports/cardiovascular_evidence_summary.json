@@ -1,0 +1,30 @@
+{
+  "code_commit": "c3c5907636767371ed08980aefdb1aa7db7910be",
+  "evidence_row_count": 1041,
+  "gene_count": 273,
+  "generated_at_utc": "2026-12-27T19:32:49.192183Z",
+  "included_anatomy_term_count": 296,
+  "inputs": {
+    "anatomy_items": "data/raw/anatomy_item.txt",
+    "anatomy_relationships": "data/raw/anatomy_relationship.txt",
+    "crispr": "data/raw/CRISPR.txt",
+    "disease_model": "data/raw/fish_model_disease.txt",
+    "fish_figure": "data/raw/genofig_fish.txt",
+    "phenotype": "data/raw/phenoGeneCleanData_fish.txt"
+  },
+  "ontology": {
+    "ontology": "ZFA",
+    "roots": [
+      {
+        "id": "ZFA:0000010",
+        "label": "cardiovascular system"
+      }
+    ],
+    "traversal_relations": [
+      "is_a",
+      "part of"
+    ]
+  },
+  "output": "reports/cardiovascular_evidence.tsv",
+  "publication_count": 280
+}
