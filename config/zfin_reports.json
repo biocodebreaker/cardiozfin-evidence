@@ -52,5 +52,17 @@
     "filename": "human_orthos.txt",
     "url": "https://zfin.org/downloads/human_orthos.txt",
     "description": "Manually curated human–zebrafish orthology records."
+  },
+  {
+    "name": "zebrafish_anatomy_terms",
+    "filename": "anatomy_item.txt",
+    "url": "https://zfin.org/downloads/anatomy_item.txt",
+    "description": "Zebrafish anatomy terms and developmental stage bounds."
+  },
+  {
+    "name": "zebrafish_anatomy_relationships",
+    "filename": "anatomy_relationship.txt",
+    "url": "https://zfin.org/downloads/anatomy_relationship.txt",
+    "description": "Zebrafish anatomy ontology relationships."
   }
 ]

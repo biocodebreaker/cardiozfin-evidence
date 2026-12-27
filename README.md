@@ -7,13 +7,14 @@ The first milestone creates a provenance-preserving local snapshot of the offici
 ## Status
 
 - Step 1: ZFIN report configuration and sequential snapshot downloader.
+- Step 2: ontology-filtered cardiovascular evidence table, transparent BM25 baseline, and publication-disjoint abstention evaluation.
 - Research plan: available in `RESEARCH_PLAN.md`.
 - Raw ZFIN reports: intentionally not committed because they are large and ZFIN controls their distribution and update schedule.
 
 ## Reproduce the snapshot
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 .venv/bin/pip install -e .
 .venv/bin/cardiozfin-snapshot --config config/zfin_reports.json --output data/raw --manifest data/raw/manifest.json
 ```
@@ -26,9 +27,13 @@ ZFIN reports are tab-delimited and are updated daily. The exact source endpoints
 
 ZFIN image files are not mirrored by this project. The initial pipeline stores figure and image identifiers and source links only; any later visual processing must use material whose reuse rights are documented.
 
+## Implemented research slice
+
+The current pilot produces an ontology-filtered evidence table, citation-linked candidate genes, and a publication-disjoint calibration report. Reproduce it with the commands in `docs/methodology.md`. Its scores are retrieval and evidence-support measurements, not claims of causal biological truth.
+
 ## Planned research slice
 
-The short-term research target is a cardiovascular evidence graph and retrieval baseline that returns candidate genes together with source-linked evidence and a calibrated `supported`, `suggestive`, or `abstain` decision. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
+The next research target is a typed evidence graph, stronger retrieval baselines, and multimodal evidence integration with experimentally defined validation. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
 
 ## License
 

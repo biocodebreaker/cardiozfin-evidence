@@ -1,0 +1,10 @@
+{
+  "ontology": "ZFA",
+  "roots": [
+    {
+      "id": "ZFA:0000010",
+      "label": "cardiovascular system"
+    }
+  ],
+  "traversal_relations": ["is_a", "part of"]
+}

@@ -15,3 +15,8 @@ data/processed/*
 reports/*
 !reports/.gitkeep
 *.part
+!reports/cardiovascular_evidence.tsv
+!reports/cardiovascular_evidence_summary.json
+!reports/candidate_genes_heart_abnormal.tsv
+!reports/candidate_genes_heart_abnormal_summary.json
+!reports/baseline_evaluation.json

@@ -16,7 +16,7 @@
       "filename": "genofig_fish.txt",
       "name": "fish_figure_relation",
       "sha256": "bb7f62cb993ab2c3bde2334c13b19c50bdbab8261a20b3e0065ced00affeb920",
-      "status": "downloaded",
+      "status": "existing",
       "url": "https://zfin.org/downloads/genofig_fish.txt"
     },
     {
@@ -25,7 +25,7 @@
       "filename": "fish_model_disease.txt",
       "name": "human_disease_models",
       "sha256": "fc7ec56452c1373b92d35545a996b445ce201b4e396bcd82b5dc52fe7aba256c",
-      "status": "downloaded",
+      "status": "existing",
       "url": "https://zfin.org/downloads/fish_model_disease.txt"
     },
     {
@@ -34,11 +34,29 @@
       "filename": "CRISPR.txt",
       "name": "crispr_reagents",
       "sha256": "e3c9583d158bdc48254abdf1725bee5c055c6c9c023c91d84fba60d3e22310bf",
-      "status": "downloaded",
+      "status": "existing",
       "url": "https://zfin.org/downloads/CRISPR.txt"
+    },
+    {
+      "bytes": 226263,
+      "description": "Zebrafish anatomy terms and developmental stage bounds.",
+      "filename": "anatomy_item.txt",
+      "name": "zebrafish_anatomy_terms",
+      "sha256": "b5d296611d1b28992f6ff7a576da45c598611de98d308bd8cbddb5ccd49de7f1",
+      "status": "downloaded",
+      "url": "https://zfin.org/downloads/anatomy_item.txt"
+    },
+    {
+      "bytes": 185586,
+      "description": "Zebrafish anatomy ontology relationships.",
+      "filename": "anatomy_relationship.txt",
+      "name": "zebrafish_anatomy_relationships",
+      "sha256": "2d4a62d37d473655bda2c3b662114117df7333b43a33cefe41227270f6179c4d",
+      "status": "downloaded",
+      "url": "https://zfin.org/downloads/anatomy_relationship.txt"
     }
   ],
-  "retrieved_at_utc": "2026-12-27T18:44:37.845312Z",
+  "retrieved_at_utc": "2026-12-27T19:24:34.881567Z",
   "schema_version": "1.0",
   "source": "ZFIN"
 }

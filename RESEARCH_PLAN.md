@@ -18,7 +18,7 @@ Ontology-normalized structured evidence combined with publication and figure pro
 
 ## 3. Data scope
 
-The initial ZFIN snapshot contains the following official reports:
+The full configuration declares the following official reports for the broader project scope:
 
 - gene-level phenotype annotations;
 - fish-level abnormal and normal phenotypes;
@@ -28,7 +28,10 @@ The initial ZFIN snapshot contains the following official reports:
 - ZFIN bibliography;
 - human disease models;
 - CRISPR reagents;
-- manually curated human–zebrafish orthology.
+- manually curated human–zebrafish orthology;
+- zebrafish anatomy terms and anatomy relationships for ontology closure.
+
+The application snapshot currently recorded in `data/raw/application-manifest.json` contains the four phenotype/context reports plus the two anatomy reports required for the implemented pilot. The remaining configured reports are future inputs and must not be described as already ingested.
 
 The download configuration is versioned in `config/zfin_reports.json`. Each snapshot is sequential, timestamped in UTC, and recorded with a SHA-256 checksum. ZFIN report files are not committed to Git because they are large, updated regularly, and remain governed by ZFIN's distribution and copyright terms.
 
@@ -141,3 +144,22 @@ Only measured results should be reported in an application. The completed work c
 - Treat uncertainty, missingness, and abstention as first-class outputs.
 - Prefer interpretable baselines before adding complex models.
 - State what has actually been run and distinguish it from planned work.
+
+
+## 12. Current implementation status
+
+At the current milestone, the repository has measured and reproducible results for
+only the following slice:
+
+- the six-report application snapshot is recorded with checksums and UTC retrieval metadata;
+- ontology closure from `ZFA:0000010` using `is_a` and `part of` yields 296 anatomy terms;
+- the filtered table contains 1,041 records, 273 genes, and 280 publications;
+- a transparent BM25 baseline produces source-linked candidate output for a declared query;
+- publication-disjoint proxy evaluation and regularized Platt calibration produce an abstention report.
+
+The evidence table and retrieval baseline are not a typed graph, multimodal model,
+causal inference system, or experimental validation. The calibration report
+estimates retrieval correctness on its generated benchmark; it does not estimate
+probability of biological truth. Any application statement must preserve this
+boundary and identify the snapshot manifest, code commit, query, split, and
+reported metrics.

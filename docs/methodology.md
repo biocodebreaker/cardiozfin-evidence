@@ -1,0 +1,68 @@
+# Implemented methodology slice
+
+This repository now contains a bounded, reproducible computational feasibility
+pilot. It is evidence retrieval, not a trained multimodal foundation model and
+not experimental validation.
+
+## 1. Ontology-filtered evidence
+
+`scripts/build_evidence_table.py` reads ZFIN's phenotype-of-zebrafish-genes
+report and retains records whose first affected anatomy term is reachable from
+`ZFA:0000010` (cardiovascular system) through the explicitly declared `is_a`
+and `part of` relations in `config/cardiovascular_ontology.json`. The original
+ZFIN IDs, source row, publication ID, figure ID, and source URLs are retained.
+
+The table also records contextual links to CRISPR, fish–figure, and disease
+model reports. These are context indicators, not independent proof of a gene's
+causal role.
+
+## 2. Retrieval baseline
+
+`scripts/run_retrieval.py` applies BM25 with `k1=1.2` and `b=0.75` to the
+evidence text, then aggregates the top three record scores per gene. The output
+contains source-record, publication, and figure URLs for every candidate. The
+`support_score` is an interpretable evidence-density heuristic; it is not a
+calibrated probability.
+
+## 3. Calibration and abstention
+
+`scripts/evaluate_baseline.py` uses a deterministic SHA-256 publication split:
+60% training, 20% calibration, and 20% test. It fits regularized Platt
+calibration on top-ranked retrieval correctness and selects the lowest
+calibrated threshold meeting the declared 20% empirical calibration risk.
+Genes absent from the training index are treated as out-of-distribution rather
+than biological negatives. The resulting abstention examples and metrics are
+written to `reports/baseline_evaluation.json`.
+
+## 4. Reproduction
+
+```bash
+PYTHONPATH=src python3 scripts/build_evidence_table.py \
+  --phenotype data/raw/phenoGeneCleanData_fish.txt \
+  --anatomy-items data/raw/anatomy_item.txt \
+  --anatomy-relationships data/raw/anatomy_relationship.txt \
+  --ontology config/cardiovascular_ontology.json \
+  --crispr data/raw/CRISPR.txt \
+  --fish-figure data/raw/genofig_fish.txt \
+  --disease-model data/raw/fish_model_disease.txt \
+  --output reports/cardiovascular_evidence.tsv \
+  --summary reports/cardiovascular_evidence_summary.json
+
+PYTHONPATH=src python3 scripts/run_retrieval.py \
+  --evidence reports/cardiovascular_evidence.tsv \
+  --query "heart abnormal" \
+  --output reports/candidate_genes_heart_abnormal.tsv \
+  --summary reports/candidate_genes_heart_abnormal_summary.json
+
+PYTHONPATH=src python3 scripts/evaluate_baseline.py \
+  --evidence reports/cardiovascular_evidence.tsv \
+  --output reports/baseline_evaluation.json
+```
+
+## 5. Interpretation boundary
+
+The current evaluation is a publication-disjoint edge-recovery proxy. It does
+not establish causal biology, calibrated probability of disease, multimodal
+representation quality, or experimental validity. Those require the missing
+experimental labels, image/video access, and collaboration protocol described
+in `RESEARCH_PLAN.md`.
