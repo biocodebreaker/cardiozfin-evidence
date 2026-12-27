@@ -20,3 +20,5 @@ reports/*
 !reports/candidate_genes_heart_abnormal.tsv
 !reports/candidate_genes_heart_abnormal_summary.json
 !reports/baseline_evaluation.json
+!reports/evidence_graph.json
+!reports/evidence_cards_heart_abnormal.json

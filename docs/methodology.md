@@ -66,3 +66,18 @@ not establish causal biology, calibrated probability of disease, multimodal
 representation quality, or experimental validity. Those require the missing
 experimental labels, image/video access, and collaboration protocol described
 in `RESEARCH_PLAN.md`.
+
+## 6. Typed evidence graph and cards
+
+`scripts/build_evidence_graph.py` constructs a row-level graph with typed nodes
+for genes, evidence records, phenotypes, anatomy terms, fish, publications,
+figures, CRISPR reagents, and disease terms. Each edge retains the source report,
+source row, input-report SHA-256, and record checksum. Evidence records are keyed
+by ZFIN record ID plus source row so repeated IDs cannot collapse distinct
+annotations.
+
+`scripts/generate_evidence_cards.py` turns ranked candidates into structured
+cards. Each claim includes its ZFIN evidence-record, gene, fish, publication, and
+figure URLs, plus graph node/edge IDs and row-level provenance. Retrieval labels
+remain explicitly heuristic until a query-distribution-specific calibrated
+policy is applied.

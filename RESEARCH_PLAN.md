@@ -155,7 +155,8 @@ only the following slice:
 - ontology closure from `ZFA:0000010` using `is_a` and `part of` yields 296 anatomy terms;
 - the filtered table contains 1,041 records, 273 genes, and 280 publications;
 - a transparent BM25 baseline produces source-linked candidate output for a declared query;
-- publication-disjoint proxy evaluation and regularized Platt calibration produce an abstention report.
+- publication-disjoint proxy evaluation and regularized Platt calibration produce an abstention report;
+- a row-level typed provenance graph and five citation-complete evidence cards are generated for the declared query `heart abnormal`.
 
 The evidence table and retrieval baseline are not a typed graph, multimodal model,
 causal inference system, or experimental validation. The calibration report
