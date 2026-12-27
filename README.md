@@ -10,6 +10,7 @@ The first milestone creates a provenance-preserving local snapshot of the offici
 - Step 2: ontology-filtered cardiovascular evidence table, transparent BM25 baseline, and publication-disjoint abstention evaluation.
 - Step 3: typed provenance graph and citation-complete evidence cards.
 - Step 4: publication-disjoint ablation of BM25, structured, and hybrid retrieval.
+- Step 5: modality and experimental-validation audit for the ML and biology workflows.
 - Research plan: available in `RESEARCH_PLAN.md`.
 - Raw ZFIN reports: intentionally not committed because they are large and ZFIN controls their distribution and update schedule.
 
@@ -35,7 +36,7 @@ The current pilot produces an ontology-filtered evidence table, typed provenance
 
 ## Planned research slice
 
-The next research target is multimodal evidence integration with experimentally defined validation. The retrieval ablation is a measurement, not evidence that the hybrid ranker is superior. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
+The next research target is multimodal evidence integration with experimentally defined validation. The modality and validation boundary is documented in `docs/modality_and_validation_audit.md`. The retrieval ablation is a measurement, not evidence that the hybrid ranker is superior. See `RESEARCH_PLAN.md` for the full methodology and evaluation design.
 
 ## License
 

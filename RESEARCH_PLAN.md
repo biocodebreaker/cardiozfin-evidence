@@ -159,6 +159,7 @@ only the following slice:
 - publication-disjoint proxy evaluation and regularized Platt calibration produce an abstention report;
 - a row-level typed provenance graph and five citation-complete evidence cards are generated for the declared query `heart abnormal`;
 - a publication-disjoint retrieval ablation compares BM25, structured overlap, and a declared hybrid, with the measured hybrid result documented as non-superior on this snapshot.
+- a modality and validation audit defines the boundary between the ML workflow, biological review, visual-data permissions, and prospective CRISPR/live-imaging validation.
 
 The evidence table, retrieval ablation, and baseline are not a multimodal model,
 causal inference system, or experimental validation. The calibration report
