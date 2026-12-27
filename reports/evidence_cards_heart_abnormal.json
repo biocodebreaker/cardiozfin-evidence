@@ -1,0 +1,1903 @@
+{
+  "card_type": "citation_complete_zfin_evidence_cards",
+  "cards": [
+    {
+      "candidate": {
+        "gene_id": "ZDB-GENE-131017-1",
+        "gene_symbol": "vclb"
+      },
+      "claims": [
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730579024",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730579024"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-22",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-22"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; pd37Tg; y1Tg",
+            "id": "ZDB-FISH-170321-22",
+            "stage_end": "ZDB-STAGE-010723-51",
+            "stage_start": "ZDB-STAGE-010723-51"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000470",
+            "name": "increased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:247fac2bd40d2a093308575234a1055336abb3ef51f5a10150a6d8a7853897ee",
+              "edge:736f9f9a2abd47496e8dbf73c00e843e429bb04dadb675180386e8a6e9e3640d",
+              "edge:9f83b68e13358dc14bfd405d62c01654c80a4caa9f0fb43490e0d6b54fa3b638",
+              "edge:c697a8142312f29ead7819dd6343db2b4c1412806ca37cda3a54b758b0e81b59",
+              "edge:e022a8d2b5e0fdc5b0cc89682600f4096dcd85279c3ab3d42efe8fd4ce1eab22",
+              "edge:ecfb9824211b8b887f56ba8ba070b7905f0d5c57331f8b2554ead9643e9eaf75"
+            ],
+            "graph_node": "evidence_record:730579024:165239",
+            "record_sha256": "d078997596c64637a9a23d058e76c552fc94109489c397bc93d9827192aa224b",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165239"
+          },
+          "record_id": "730579024"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730503055",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730503055"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-20",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-20"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; y1Tg",
+            "id": "ZDB-FISH-170321-20",
+            "stage_end": "ZDB-STAGE-010723-51",
+            "stage_start": "ZDB-STAGE-010723-51"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000937",
+            "name": "disorganized",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:05314f45e95b97fa09f132f9f17937f2960e1073fb4bbf805a5a02f96b657b2e",
+              "edge:644b59655013315af438921dab761aa2ba730904bd6adbb98d516637dc1de984",
+              "edge:6cc191e04e0723abbacbb11ce01dad8df5c7f44d8568e9f5ce46302d7a70b5da",
+              "edge:76866c48d2af26f290be8600b2fda4c797e0d146148a4cf6b89baa9d94a77faf",
+              "edge:942d88d8b22354cd763f6c817db724eb7f2af4dcab3dfbe567e7d75a3968908a",
+              "edge:c98e8568389684f3ae3b205f9f1d64d049b28721936f4dc62e553cdd4e947758"
+            ],
+            "graph_node": "evidence_record:730503055:165241",
+            "record_sha256": "fdab6a67a4190b8165be9f37e41b2ff1752db13ca9e351bb2052f06abfc33542",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165241"
+          },
+          "record_id": "730503055"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730671206",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730671206"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-12",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-12"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-25",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-25"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>",
+            "id": "ZDB-FISH-170321-12",
+            "stage_end": "ZDB-STAGE-010723-52",
+            "stage_start": "ZDB-STAGE-010723-52"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0010001",
+            "name": "disconnected",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:072c4c4844f675d29dcd64805e32214b00013a5ecc3fdb5a36d6bdd369e3ed58",
+              "edge:14ebb3c9acd44c76c211450aecebb3dec35acfa99932b8f835ad60c8333e42b4",
+              "edge:6b405639bb2cfcafce720e192435ca6e58d79f2ad7bfc0d81d9232f5fe4abdd0",
+              "edge:7348e11ea552ecf004b9c9d6fab09c19b7a960ed4fc78abf8b227830336be59f",
+              "edge:94bf1726f269934d89363fa29060e15f700dadf9b2e720f831a5e213f026712c",
+              "edge:da7996635bb78ea71475f59cf93cb3b7fef67372259906fba072cfbd1684e8f9"
+            ],
+            "graph_node": "evidence_record:730671206:165242",
+            "record_sha256": "91a3169aa5af222e2f52348689d9bea139ceaa88eaef7336ea870dcc9b027557",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165242"
+          },
+          "record_id": "730671206"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730618363",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730618363"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-20",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-20"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; y1Tg",
+            "id": "ZDB-FISH-170321-20",
+            "stage_end": "ZDB-STAGE-010723-49",
+            "stage_start": "ZDB-STAGE-010723-49"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000470",
+            "name": "increased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:5fccfe5ab79cf056e7aa65c3412e887bc28f0999b9215d30cea0d3c5dbd6abfc",
+              "edge:6d493a74a1f4f28fb03678808c9fc67c136da4b4b59db01f240c8fe7378445aa",
+              "edge:8d075ac01c5075110c52974f13e6ea38fc36c00c8c6c82744cc6cef5c9b9cf12",
+              "edge:ce2cf6593d077d144fd9479a170b4c5ee60921b50f9bc4aa01d3315204654f8f",
+              "edge:ed2f5bbd76a08ba3f9eca8be5b1adc33561d47675c4b283880299b4921becd0b",
+              "edge:f535fd2a00b131ed75b02dd71b2f1d49e82962156c454379a986a729bc68ef0b"
+            ],
+            "graph_node": "evidence_record:730618363:165261",
+            "record_sha256": "0bffb2a21d6165b2cdc2ed8bd589d5e01d2157424b272de88610637757d9a934",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165261"
+          },
+          "record_id": "730618363"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730578977",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730578977"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-20",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-20"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; y1Tg",
+            "id": "ZDB-FISH-170321-20",
+            "stage_end": "ZDB-STAGE-010723-52",
+            "stage_start": "ZDB-STAGE-010723-52"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000470",
+            "name": "increased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:246b7cd94b67687d2fbfb68ca9fa5244d89ea9e43f8cc6b7e90348d7b8433ec4",
+              "edge:300eb6825faded326f581cea2e94e97bf26ad7e6aead5cf0fe9e42c1a1705ea0",
+              "edge:5d8895bf306546286e1d7a398aca5c3f57e81ece3f4b025bfd20f7618fb9b76e",
+              "edge:61b7d4715a301da9110dfdb7e67c01ae284aeee1af19ab554c1eb03da82fca3f",
+              "edge:7c9030d03066b4b3f949ef4a7a81ce69581640feda51783ca2263331dc0a988d",
+              "edge:cda5052257a52532eeb5c8288fdb15151610ebd151a7b345673e77f27be19af0"
+            ],
+            "graph_node": "evidence_record:730578977:165262",
+            "record_sha256": "d4ca4afc16bbb76ebc3868b3bd556821d70a27940af3a044c36a5e857385f453",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165262"
+          },
+          "record_id": "730578977"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730578978",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730578978"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-20",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-20"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; y1Tg",
+            "id": "ZDB-FISH-170321-20",
+            "stage_end": "ZDB-STAGE-010723-52",
+            "stage_start": "ZDB-STAGE-010723-52"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000937",
+            "name": "disorganized",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:18cc84d37377b27a2dcee0ff36e7185f0b8356361f4838ff995f1284eab47fb0",
+              "edge:75fd45b809e7be20fdd82acb2a6f3a6de137a2e6225ff041b63b148d6e23d600",
+              "edge:79a71449bfcd8cf584f078a6c2dc2f2dd96888385956913697798d93700bd153",
+              "edge:98edbd5e00052d24b839f819f0c09b522255f0422f9cdfb94453b40c059aeace",
+              "edge:c3f83e82702ed8cd0fbddda6f8bce2b3bf221120409808a4f90a4d81bfc978a9",
+              "edge:c8ff37d1ee9bd7c0114935ffee4458625373e334c4fd4037fa50c070ed759d08"
+            ],
+            "graph_node": "evidence_record:730578978:165263",
+            "record_sha256": "7d37746a673599866b377f56ac403cf59882731faffc4760ec5a4992d214b926",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165263"
+          },
+          "record_id": "730578978"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730618364",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730618364"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-20",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-20"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; y1Tg",
+            "id": "ZDB-FISH-170321-20",
+            "stage_end": "ZDB-STAGE-010723-49",
+            "stage_start": "ZDB-STAGE-010723-49"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000937",
+            "name": "disorganized",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:95ed0b80fbe42cc2b2cdfbfe1d17944f92aef0aad7d2974bee51df62c9007c36",
+              "edge:a4dcfc06a0a74ccd484c7a2ad436cb61be4c53c046872e1107c9940698f61844",
+              "edge:b793cf94f291059ab951f06b319d50b014c09fce7d2d23f5970cb739c96e7f31",
+              "edge:bf42697770ad208707504cee6eb1d565c3a094fb10409a863f01c7c0f0eb315f",
+              "edge:e72cb75af4cab51e612344242c2d00c0fc1ca76a24d073e22f62b6f85188610b",
+              "edge:ec2871c6b78d3d6456bde146c011f72fa02048cf991a302cd2742b95c60d5bed"
+            ],
+            "graph_node": "evidence_record:730618364:165264",
+            "record_sha256": "9907c4e3230fb9c7666d034dd19c5eca98b36f28bfb55e90d5fcae2f730b07c1",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165264"
+          },
+          "record_id": "730618364"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005314",
+            "name": "blood vessel"
+          },
+          "citations": [
+            {
+              "id": "730503054",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730503054"
+            },
+            {
+              "id": "ZDB-GENE-131017-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-131017-1"
+            },
+            {
+              "id": "ZDB-FISH-170321-20",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170321-20"
+            },
+            {
+              "id": "ZDB-PUB-160901-2",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-160901-2"
+            },
+            {
+              "id": "ZDB-FIG-161110-12",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-161110-12"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "vclb<sup>gd4Gt/gd4Gt</sup>; y1Tg",
+            "id": "ZDB-FISH-170321-20",
+            "stage_end": "ZDB-STAGE-010723-51",
+            "stage_start": "ZDB-STAGE-010723-51"
+          },
+          "gene": {
+            "id": "ZDB-GENE-131017-1",
+            "symbol": "vclb"
+          },
+          "phenotype": {
+            "id": "PATO:0000470",
+            "name": "increased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:22b27bf81148ee417d8d55f0a9fb2e4941fbf79ba3f52b4fdf6e26d95730230e",
+              "edge:6d5212369175df170337fb60a751ab07251c86ce4153550f1d8d517a5ab910a6",
+              "edge:6ef23c2762f7ea8b77e655545c78383d6f7f1927775b6c7adb30876e20373cc1",
+              "edge:7ae57a77a18d8008eda5eaf9b66bb2930b7e1056a1660a30a096afea62371189",
+              "edge:c3811ff3fd2c7cea02a871260bc66b389e4ccdab2b085db1b74f0483a89b1d9e",
+              "edge:f64f8a8d81bdbd56def0ba4ba541422f5bad18768773d33cf187a67161a3f929"
+            ],
+            "graph_node": "evidence_record:730503054:165271",
+            "record_sha256": "a60b701ad64b379be161e2aa08252b65d18a6d67d5cba4039df40f8ebd7953e1",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "165271"
+          },
+          "record_id": "730503054"
+        }
+      ],
+      "evidence_summary": {
+        "crispr_context_records": 8,
+        "disease_model_context_records": 0,
+        "figure_count": 2,
+        "publication_count": 1,
+        "record_count": 8
+      },
+      "rank": 1,
+      "retrieval": {
+        "decision": "supported",
+        "decision_semantics": "uncalibrated evidence-density heuristic; not biological probability",
+        "score": 16.207332,
+        "support_score": 0.913706
+      }
+    },
+    {
+      "candidate": {
+        "gene_id": "ZDB-GENE-990714-26",
+        "gene_symbol": "lef1"
+      },
+      "claims": [
+        {
+          "anatomy": {
+            "id": "ZFA:0005065",
+            "name": "heart valve"
+          },
+          "citations": [
+            {
+              "id": "740089187",
+              "role": "evidence_record",
+              "url": "https://zfin.org/740089187"
+            },
+            {
+              "id": "ZDB-GENE-990714-26",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-990714-26"
+            },
+            {
+              "id": "ZDB-FISH-260819-13",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-260819-13"
+            },
+            {
+              "id": "ZDB-PUB-260206-14",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-260206-14"
+            },
+            {
+              "id": "ZDB-FIG-260819-17",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-260819-17"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "AB + MO7-lef1",
+            "id": "ZDB-FISH-260819-13",
+            "stage_end": "ZDB-STAGE-010723-47",
+            "stage_start": "ZDB-STAGE-010723-47"
+          },
+          "gene": {
+            "id": "ZDB-GENE-990714-26",
+            "symbol": "lef1"
+          },
+          "phenotype": {
+            "id": "PATO:0000586",
+            "name": "increased size",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:03486d2c3a5569032a3875ee28a42b5af4c400ac9adc751e5582600c40114558",
+              "edge:3d8d8a66ad982c82b4b6aa6cbf7de9eee30e2f57849c34d6013534cdf597150c",
+              "edge:3f6d1ff933aadebb859529edb75f6d2bfedd19650330da27346918da6f52e2fa",
+              "edge:43a2bfc70a2e8c06b4df5a91ff51c71113a8b631ca2526135cd093aa623aea10",
+              "edge:bbcbb97b827a423c206cd5bfbc0813b3e0589d98d30cc5a7945151ee747e0ff0",
+              "edge:f737135250a15fce38e1973e48218251d5a39437b0c9b83a8950c576331b2227"
+            ],
+            "graph_node": "evidence_record:740089187:81380",
+            "record_sha256": "5b4056c9410c7c2812b82e06ed8d445a373fa3bd2e871ef1c9789eac420352c8",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "81380"
+          },
+          "record_id": "740089187"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005065",
+            "name": "heart valve"
+          },
+          "citations": [
+            {
+              "id": "740089191",
+              "role": "evidence_record",
+              "url": "https://zfin.org/740089191"
+            },
+            {
+              "id": "ZDB-GENE-990714-26",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-990714-26"
+            },
+            {
+              "id": "ZDB-FISH-260819-13",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-260819-13"
+            },
+            {
+              "id": "ZDB-PUB-260206-14",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-260206-14"
+            },
+            {
+              "id": "ZDB-FIG-260819-19",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-260819-19"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "AB + MO7-lef1",
+            "id": "ZDB-FISH-260819-13",
+            "stage_end": "ZDB-STAGE-010723-47",
+            "stage_start": "ZDB-STAGE-010723-47"
+          },
+          "gene": {
+            "id": "ZDB-GENE-990714-26",
+            "symbol": "lef1"
+          },
+          "phenotype": {
+            "id": "PATO:0000051",
+            "name": "morphology",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:1e54217888367aa4e5fcbfb6a353fe8744c704dd77a2d409a880aaf5ee8049c9",
+              "edge:29cf9c133ecaf057d4d4da3e37958e2c78e49e1ae5ec2fb8d8d0d8d0e101267a",
+              "edge:33710ac449eb38da39b6f8df973102c576445f59d9c3be2fb67b2002a9c68c4c",
+              "edge:374e36c8baeaa76a2ec925a000a8a3bb7e84b2d02d70bf8c3d1ac6f282a48634",
+              "edge:59b2fb3b687424fd4b1d12714441b0d8e32338e8a40eafd07e240d0d2ff3d3e7",
+              "edge:bed0fa3dc7f8ffda53c16111fd911bb8d59311e3109abc2f231461f02437f477"
+            ],
+            "graph_node": "evidence_record:740089191:81398",
+            "record_sha256": "f0628842c71a7b0336e5330c94fc32a260592a15a5e4c9b1e294538f34bbb79b",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "81398"
+          },
+          "record_id": "740089191"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005065",
+            "name": "heart valve"
+          },
+          "citations": [
+            {
+              "id": "740089186",
+              "role": "evidence_record",
+              "url": "https://zfin.org/740089186"
+            },
+            {
+              "id": "ZDB-GENE-990714-26",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-990714-26"
+            },
+            {
+              "id": "ZDB-FISH-260819-13",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-260819-13"
+            },
+            {
+              "id": "ZDB-PUB-260206-14",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-260206-14"
+            },
+            {
+              "id": "ZDB-FIG-260819-17",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-260819-17"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "AB + MO7-lef1",
+            "id": "ZDB-FISH-260819-13",
+            "stage_end": "ZDB-STAGE-010723-47",
+            "stage_start": "ZDB-STAGE-010723-47"
+          },
+          "gene": {
+            "id": "ZDB-GENE-990714-26",
+            "symbol": "lef1"
+          },
+          "phenotype": {
+            "id": "PATO:0000051",
+            "name": "morphology",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:0080966c397f7882ab6effcfda7eb27d6326446c95dde9c1c022746bc25148de",
+              "edge:0ace630cf737e20087e54c426d6b646cd661fc667db17ba55c821828d92b03a9",
+              "edge:1688987213427a9aa97b70fc913f633d0af7642008f849571f348df957b03391",
+              "edge:4ade309c19e74ccc0e87c82a29030a5c5c3078104166f6d961ea682d96f67252",
+              "edge:b283d94aa072e1ccd1758553a4e358ee31dc8f800ac872f6c2a84bad1e7d9d0d",
+              "edge:d4bc787df7691b01171392b19a7f1adce2ac9038eb842d1ba273319c1976758b"
+            ],
+            "graph_node": "evidence_record:740089186:81403",
+            "record_sha256": "09fd7aad4ea94fb09b8750f7328c692858f5b5b447dcb3404b4da22ba9c4b612",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "81403"
+          },
+          "record_id": "740089186"
+        }
+      ],
+      "evidence_summary": {
+        "crispr_context_records": 3,
+        "disease_model_context_records": 0,
+        "figure_count": 2,
+        "publication_count": 1,
+        "record_count": 3
+      },
+      "rank": 2,
+      "retrieval": {
+        "decision": "supported",
+        "decision_semantics": "uncalibrated evidence-density heuristic; not biological probability",
+        "score": 15.933923,
+        "support_score": 0.826226
+      }
+    },
+    {
+      "candidate": {
+        "gene_id": "ZDB-GENE-000511-1",
+        "gene_symbol": "hand2"
+      },
+      "claims": [
+        {
+          "anatomy": {
+            "id": "ZFA:0005490",
+            "name": "myocardial precursor"
+          },
+          "citations": [
+            {
+              "id": "730685025",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730685025"
+            },
+            {
+              "id": "ZDB-GENE-000511-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000511-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-15148",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-15148"
+            },
+            {
+              "id": "ZDB-PUB-090720-3",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-090720-3"
+            },
+            {
+              "id": "ZDB-FIG-090915-30",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-090915-30"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "AB + MO2-hand2",
+            "id": "ZDB-FISH-150901-15148",
+            "stage_end": "ZDB-STAGE-010723-16",
+            "stage_start": "ZDB-STAGE-010723-16"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000511-1",
+            "symbol": "hand2"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:1bf12209f43f699f938f637f6494d1d2626c8cc19d5f3003b619c8ca4997f2d4",
+              "edge:210d6011dfbbb274401b0697dedd61ed7131642fb5144c8b0025db5ab56f3be8",
+              "edge:7ed7ac6274ad53bf9bf4b3f8390e3d705ee42d2de344899b99bf8a1076c333ee",
+              "edge:93bae9049dfe74cf473248afa325a2cbe5e4915589ca36d530d2360e6b5f14ed",
+              "edge:f5bf70427bdc374cacbdb5cf98b2a000b4fc71fbbb69c65c4a93ecdc55400761",
+              "edge:fd2c453c7d98fe0870c8fb32547ff6fd94fa4f9ba9b36042ba635fcd9b91da12"
+            ],
+            "graph_node": "evidence_record:730685025:64189",
+            "record_sha256": "0ab0d35bf515333c27308adfe5ed474e7bbb18067eb7eb534820ca7652a2c643",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "64189"
+          },
+          "record_id": "730685025"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005490",
+            "name": "myocardial precursor"
+          },
+          "citations": [
+            {
+              "id": "730666315",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730666315"
+            },
+            {
+              "id": "ZDB-GENE-000511-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000511-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-7560",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-7560"
+            },
+            {
+              "id": "ZDB-PUB-000622-1",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-000622-1"
+            },
+            {
+              "id": "ZDB-FIG-111012-4",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-111012-4"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "hand2<sup>c99/c99</sup>",
+            "id": "ZDB-FISH-150901-7560",
+            "stage_end": "ZDB-STAGE-010723-10",
+            "stage_start": "ZDB-STAGE-010723-10"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000511-1",
+            "symbol": "hand2"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:1885746521bc0f1a3e15b6f3c5a428b5cad940a30700836353efd00863fa73d7",
+              "edge:3b482e3ef3cbc3127f8e5357db701bf977504d1bfad1f63c0d22dcec15c255f7",
+              "edge:65d26bf2484b98712df213fc3d4833e8d327b7b277a339865f1067010da1058a",
+              "edge:77c82be599db00b191bfa0b5eae475a0d666f71025ea21819bf6e6515702cfc8",
+              "edge:826a8cb0b9381966dbb25a750d1d3117c1047284b3710163906bec058c89cef3",
+              "edge:faa7611d0cd4793871e88b92a9b93f9c376ebbded4baa94d516b1593987448d2"
+            ],
+            "graph_node": "evidence_record:730666315:64228",
+            "record_sha256": "c0a77d54093a3ecc4580630c5ee639790d8d3b47ebbc8d6c014031ce5dd46f12",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "64228"
+          },
+          "record_id": "730666315"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0005490",
+            "name": "myocardial precursor"
+          },
+          "citations": [
+            {
+              "id": "730616371",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730616371"
+            },
+            {
+              "id": "ZDB-GENE-000511-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000511-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-7560",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-7560"
+            },
+            {
+              "id": "ZDB-PUB-000622-1",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-000622-1"
+            },
+            {
+              "id": "ZDB-FIG-111012-4",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-111012-4"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "hand2<sup>c99/c99</sup>",
+            "id": "ZDB-FISH-150901-7560",
+            "stage_end": "ZDB-STAGE-010723-30",
+            "stage_start": "ZDB-STAGE-010723-30"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000511-1",
+            "symbol": "hand2"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:40cffba9449a7ac759fc7c3331c565836d54e3f2e903b7ebb85d6958ffd06ded",
+              "edge:41c23dd1c6980ea529df17f3b5decb3c4f6693312808673820bbb70544104ff5",
+              "edge:a5fbd40ea5e5bbb308208b5428a128b3d41a471a6883fa999b21959fe5d7d34e",
+              "edge:c387dbd4799ac66532d4e93a16d95e633971a9d353447058270e7b732ebf5201",
+              "edge:d167887fa60fc9165b153e7315f1ebdfdc10b9aa39b4e218225cf79f706a04da",
+              "edge:f037cf66eef664df20bc6f39d17b32b1151b1e2523d0dc7f6444d843e3acced3"
+            ],
+            "graph_node": "evidence_record:730616371:64237",
+            "record_sha256": "6296bfea3fb5ed1b4ce00396ac6efe2814f155aa62cb86d5b891d2aa8e48991f",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "64237"
+          },
+          "record_id": "730616371"
+        }
+      ],
+      "evidence_summary": {
+        "crispr_context_records": 3,
+        "disease_model_context_records": 0,
+        "figure_count": 2,
+        "publication_count": 2,
+        "record_count": 3
+      },
+      "rank": 3,
+      "retrieval": {
+        "decision": "supported",
+        "decision_semantics": "uncalibrated evidence-density heuristic; not biological probability",
+        "score": 15.387104,
+        "support_score": 0.877544
+      }
+    },
+    {
+      "candidate": {
+        "gene_id": "ZDB-GENE-020712-1",
+        "gene_symbol": "pals1a"
+      },
+      "claims": [
+        {
+          "anatomy": {
+            "id": "ZFA:0009316",
+            "name": "cardiac muscle cell"
+          },
+          "citations": [
+            {
+              "id": "730644058",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730644058"
+            },
+            {
+              "id": "ZDB-GENE-020712-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-020712-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-7471",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-7471"
+            },
+            {
+              "id": "ZDB-PUB-080722-12",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-080722-12"
+            },
+            {
+              "id": "ZDB-FIG-081209-2",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-081209-2"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "twu34Tg + MO3-pals1a + MO4-tp53",
+            "id": "ZDB-FISH-150901-7471",
+            "stage_end": "ZDB-STAGE-010723-32",
+            "stage_start": "ZDB-STAGE-010723-32"
+          },
+          "gene": {
+            "id": "ZDB-GENE-020712-1",
+            "symbol": "pals1a"
+          },
+          "phenotype": {
+            "id": "PATO:0000141",
+            "name": "structure",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:19348f45b67da82b25e96f24699b51c8243db3abb9816a0cf8abe7c0f792a8ca",
+              "edge:3a06b0f0fdfc668d668de252cac62d7f8c1ab9ca0af44da8f6075ba4a1a8c16f",
+              "edge:612958d6d44a71b4e786f88e9a7efed6943005c3cc26c02bae03bd8e923959b0",
+              "edge:74732f4fa987d860cbe8f576a085dd82224037239610734f428a8968a77f9796",
+              "edge:ac7ef17d4575d698da4155ac743c24fdbe73239a8959ecf39ad95cca411b23f8",
+              "edge:e6758310ebc49be6017caa983b024caeb73ab20e3a3a9142db1ecc2911205595"
+            ],
+            "graph_node": "evidence_record:730644058:106302",
+            "record_sha256": "d6dbcb69dcc8bddcb27593c70f1361773437a42d24e67dab27c148aded6721ba",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "106302"
+          },
+          "record_id": "730644058"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0009316",
+            "name": "cardiac muscle cell"
+          },
+          "citations": [
+            {
+              "id": "730644058",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730644058"
+            },
+            {
+              "id": "ZDB-GENE-020712-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-020712-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-7471",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-7471"
+            },
+            {
+              "id": "ZDB-PUB-080722-12",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-080722-12"
+            },
+            {
+              "id": "ZDB-FIG-081209-2",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-081209-2"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "twu34Tg + MO3-pals1a + MO4-tp53",
+            "id": "ZDB-FISH-150901-7471",
+            "stage_end": "ZDB-STAGE-010723-32",
+            "stage_start": "ZDB-STAGE-010723-32"
+          },
+          "gene": {
+            "id": "ZDB-GENE-020712-1",
+            "symbol": "pals1a"
+          },
+          "phenotype": {
+            "id": "PATO:0000141",
+            "name": "structure",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:3b9baad61050d7ea89ab1dcadab2c6624382848f012f171794d99816e2523b4d",
+              "edge:4abfde767b19976691ddf97712fb29d95aa3669c9ca79aeea92828c408e83639",
+              "edge:5d5cda291a9096c95ed6506a607811081a2798b650ae3417731f418caeee5b81",
+              "edge:755530d41ac7224baa2b5326caf210c18db4a0afa949672bf50f50a291c7837c",
+              "edge:9793b10018c8740e38b62089e9dbc731dbf359736cc74af02ae23793097455ae",
+              "edge:df15ebb7aff2be8e8ca99b0e20788c75e4a7a8515e6cf9bee818e38b1a963107"
+            ],
+            "graph_node": "evidence_record:730644058:106303",
+            "record_sha256": "d6dbcb69dcc8bddcb27593c70f1361773437a42d24e67dab27c148aded6721ba",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "106303"
+          },
+          "record_id": "730644058"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0009316",
+            "name": "cardiac muscle cell"
+          },
+          "citations": [
+            {
+              "id": "730644057",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730644057"
+            },
+            {
+              "id": "ZDB-GENE-020712-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-020712-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-7471",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-7471"
+            },
+            {
+              "id": "ZDB-PUB-080722-12",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-080722-12"
+            },
+            {
+              "id": "ZDB-FIG-081209-2",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-081209-2"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "twu34Tg + MO3-pals1a + MO4-tp53",
+            "id": "ZDB-FISH-150901-7471",
+            "stage_end": "ZDB-STAGE-010723-32",
+            "stage_start": "ZDB-STAGE-010723-32"
+          },
+          "gene": {
+            "id": "ZDB-GENE-020712-1",
+            "symbol": "pals1a"
+          },
+          "phenotype": {
+            "id": "PATO:0000117",
+            "name": "size",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:2afd069e6fbc4a835ada79a149d9bb229fd7eb09b1b45b3a279efaa9f590b967",
+              "edge:64b545e9542b571d46d841cc415f61af805efdc36a5a2d5fc5e827b6a8dc5ab2",
+              "edge:b32d8dc459f61dd927c6cf40fecddbbf8fb9536c32d7136e3bdad4fecc4263e0",
+              "edge:b782082b20e468e7358f05d54148e6e0321051a5b46b960d2363e6b982ca149b",
+              "edge:dbecbd0082dbb7868b41370bfa24c4059fc65684465290a58c9e60ed3badb866",
+              "edge:f467b39faaf6ec4c489c3a5b216ee30e14d09284919542a9ee4f2bc84410e3d7"
+            ],
+            "graph_node": "evidence_record:730644057:106304",
+            "record_sha256": "90a2b157b43518399d3ee5a926470a2682d0c15207214e114c08580486f53dca",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "106304"
+          },
+          "record_id": "730644057"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0009316",
+            "name": "cardiac muscle cell"
+          },
+          "citations": [
+            {
+              "id": "730644057",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730644057"
+            },
+            {
+              "id": "ZDB-GENE-020712-1",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-020712-1"
+            },
+            {
+              "id": "ZDB-FISH-150901-7471",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-150901-7471"
+            },
+            {
+              "id": "ZDB-PUB-080722-12",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-080722-12"
+            },
+            {
+              "id": "ZDB-FIG-081209-2",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-081209-2"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "twu34Tg + MO3-pals1a + MO4-tp53",
+            "id": "ZDB-FISH-150901-7471",
+            "stage_end": "ZDB-STAGE-010723-32",
+            "stage_start": "ZDB-STAGE-010723-32"
+          },
+          "gene": {
+            "id": "ZDB-GENE-020712-1",
+            "symbol": "pals1a"
+          },
+          "phenotype": {
+            "id": "PATO:0000117",
+            "name": "size",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:44c26c9363a884b987226213b78f9f7b4a6dde7f4880e51ac2b56d4074d2cdfe",
+              "edge:6f1e24ff66890654a9a5a4ddb07e879a0dafbb5d1af6e886db189fc9e2a062e9",
+              "edge:72634c6756e8bb24de600458b0cadee1c705189068101c9bd9d4f47fd8e07ac2",
+              "edge:f44235bc6d574d53d0c653d397a27ccdfff7d50841c1214cef62c499d6aa5e2f",
+              "edge:f572754ae3ae2aa7da5a1f324075dc3b1395c776f93d8f3caed4d18b24e315b5",
+              "edge:f8d4cf7bdec0adcce50de9bcbc58906cb79d39f61e70c4f87c96ca76f4a4382c"
+            ],
+            "graph_node": "evidence_record:730644057:106305",
+            "record_sha256": "90a2b157b43518399d3ee5a926470a2682d0c15207214e114c08580486f53dca",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "106305"
+          },
+          "record_id": "730644057"
+        }
+      ],
+      "evidence_summary": {
+        "crispr_context_records": 4,
+        "disease_model_context_records": 0,
+        "figure_count": 1,
+        "publication_count": 1,
+        "record_count": 4
+      },
+      "rank": 4,
+      "retrieval": {
+        "decision": "supported",
+        "decision_semantics": "uncalibrated evidence-density heuristic; not biological probability",
+        "score": 15.387104,
+        "support_score": 0.877544
+      }
+    },
+    {
+      "candidate": {
+        "gene_id": "ZDB-GENE-000427-7",
+        "gene_symbol": "tbx20"
+      },
+      "claims": [
+        {
+          "anatomy": {
+            "id": "ZFA:0009316",
+            "name": "cardiac muscle cell"
+          },
+          "citations": [
+            {
+              "id": "730561919",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730561919"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-171221-1",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-171221-1"
+            },
+            {
+              "id": "ZDB-PUB-161203-6",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161203-6"
+            },
+            {
+              "id": "ZDB-FIG-171205-2",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-171205-2"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>m245/m245</sup>",
+            "id": "ZDB-FISH-171221-1",
+            "stage_end": "ZDB-STAGE-010723-8",
+            "stage_start": "ZDB-STAGE-010723-8"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:13c39f2ead92621471798a4864fe95c2ef2ab966baf6a160192516a3ecb40664",
+              "edge:23c5f206e306e2ee6bdd4f3ffac7e2382e425ee62810fa2c67bb2dfc485f4719",
+              "edge:28d6b4f10310ac95a1b995748563fd74067551a04abd96ff138b6f54f340d53a",
+              "edge:488e5656eed4e98aef1888071b1f676f9dff24a50d41d41424bb33cf50de8557",
+              "edge:6891f2decbad217275e5330d2484c6ed95736a9d89b39b4230ba93a60f359c69",
+              "edge:eca02f4cfc7004999e1047509f3a87f72acd364acf4bae1ed2070b0295f3cbc6"
+            ],
+            "graph_node": "evidence_record:730561919:147588",
+            "record_sha256": "242f676d18544530edabfcc10577d6cfb53a6def5293849b284448e25f3e6f99",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147588"
+          },
+          "record_id": "730561919"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0000028",
+            "name": "heart primordium"
+          },
+          "citations": [
+            {
+              "id": "730479187",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730479187"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-170309-4",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170309-4"
+            },
+            {
+              "id": "ZDB-PUB-161215-24",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161215-24"
+            },
+            {
+              "id": "ZDB-FIG-170206-19",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-170206-19"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>la1110/la1110</sup>",
+            "id": "ZDB-FISH-170309-4",
+            "stage_end": "ZDB-STAGE-020626-1",
+            "stage_start": "ZDB-STAGE-020626-1"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:3abaa0782337acb47504bcdb54c0aa3657be2affe9bbaa4b250da12ba752cf41",
+              "edge:d274f954931fea2c4c06b670ab04b32e7280c2bdc3b9785920c12b7448b74a8b",
+              "edge:e03d3087641c4f41715e8cd031f30fa307c0030ed199460808a212e440cd00a4",
+              "edge:e7e5e2e42390151fac058fa9405598c809d7f2cae488376e7a79feee1eb9d19b",
+              "edge:ed40e771f58a4779580885e75dbb302fc7ec03a8cd3e55cb3261aa9e82d954e0",
+              "edge:f1b4f4b43bb55d886cd51c5d577c04466909ea31b81ccd32e279a44cfe108583"
+            ],
+            "graph_node": "evidence_record:730479187:147591",
+            "record_sha256": "ab53c4abf1ab3e5f8dc8f0f9737db6294379106b96bd7fdc588dbc3b731ca6d9",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147591"
+          },
+          "record_id": "730479187"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0000028",
+            "name": "heart primordium"
+          },
+          "citations": [
+            {
+              "id": "730475723",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730475723"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-170309-4",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170309-4"
+            },
+            {
+              "id": "ZDB-PUB-161215-24",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161215-24"
+            },
+            {
+              "id": "ZDB-FIG-170206-18",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-170206-18"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>la1110/la1110</sup>",
+            "id": "ZDB-FISH-170309-4",
+            "stage_end": "ZDB-STAGE-020626-1",
+            "stage_start": "ZDB-STAGE-020626-1"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:59ca60ab981ae3bf82e31a6d6ae1961b5e556de441331c44a79525434351ad03",
+              "edge:66b4350c1bf525f788b0b1c80968e54ebc7c179db7ceb8fe80db639bfbdb2ee5",
+              "edge:72fcdb5972b33d096de4043c1f9ed831cb616c7ca85aaca57bd2b6033081b053",
+              "edge:9f9ac4847590f4399e690815a1ff9d9250dfc121fdd1642480917601691c9b5e",
+              "edge:aa63594879f4ab4e7e2f1867376764db4e188f4cda5e1ee12a7e627c33eac783",
+              "edge:c1e89c94cd76284f131680fb3bff686c96951dc0d91f5d10dce5689ed958d842"
+            ],
+            "graph_node": "evidence_record:730475723:147603",
+            "record_sha256": "c2c618c6a170c0332cc403110246fe616b25753470f36920c807bf8fd02d700b",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147603"
+          },
+          "record_id": "730475723"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0000028",
+            "name": "heart primordium"
+          },
+          "citations": [
+            {
+              "id": "730455455",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730455455"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-170309-4",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170309-4"
+            },
+            {
+              "id": "ZDB-PUB-161215-24",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161215-24"
+            },
+            {
+              "id": "ZDB-FIG-170206-17",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-170206-17"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>la1110/la1110</sup>",
+            "id": "ZDB-FISH-170309-4",
+            "stage_end": "ZDB-STAGE-020626-1",
+            "stage_start": "ZDB-STAGE-020626-1"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:881542606753c75e69803cbdffb69047cd079d41cbccca539f8bb2eaffd6d448",
+              "edge:9a59804722b8b08bf1c23b9ddb799283bee6d693b36d93b3aa8261596903fae8",
+              "edge:c710860608a726546d68fe57a0556fd76565541195815d7ba2af7f188ebee01e",
+              "edge:d78ca97ce72c0701c2765b3f8adb22fff83a235bb463544f7ac71471c9b7defe",
+              "edge:ece76e5039f30e80cd10b6aaca3b52c7c02028b787505d7029e01d8c18c2d903",
+              "edge:ffeeb00e7e6b636cc43f46fe778f0d271be8de73e1226f65694d2e8bd48d774e"
+            ],
+            "graph_node": "evidence_record:730455455:147622",
+            "record_sha256": "aecfe011eaaa770774484458126d6a3fb09875cff791aab227d00a156d0db97f",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147622"
+          },
+          "record_id": "730455455"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0000028",
+            "name": "heart primordium"
+          },
+          "citations": [
+            {
+              "id": "730455454",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730455454"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-170309-4",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170309-4"
+            },
+            {
+              "id": "ZDB-PUB-161215-24",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161215-24"
+            },
+            {
+              "id": "ZDB-FIG-170206-17",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-170206-17"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>la1110/la1110</sup>",
+            "id": "ZDB-FISH-170309-4",
+            "stage_end": "ZDB-STAGE-020626-1",
+            "stage_start": "ZDB-STAGE-020626-1"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:45ef3446d059a9db4d8d775b0ef5df8c9f31ec2755a74f421bae46ba6e679ed5",
+              "edge:795b4fe2d30ccf514bc59f1b9ec34c4dd296b40bc9a044ddeabe100a4356c203",
+              "edge:7cd696e938c5f7378bbb61f3b7a708bf86a6c3d21a6a9abb45b4f162a2e6d205",
+              "edge:7f61b70060e4d2b54bb06e5c1b4a4a2e6cbc1fe4f62f0ab3fb30c207b2e117a5",
+              "edge:c1ea77e62c8e01c21082e200044e942621120458a29deb13b64051094068f9cb",
+              "edge:d6892024195acfe9d5211c123ad2e69d07b495319060ff266c2ef63c3dd2d62a"
+            ],
+            "graph_node": "evidence_record:730455454:147623",
+            "record_sha256": "31ee572abfd9d08f1346a379cdbb62c343df1ea258ec5f35e50ebe772052b161",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147623"
+          },
+          "record_id": "730455454"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0000028",
+            "name": "heart primordium"
+          },
+          "citations": [
+            {
+              "id": "730453581",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730453581"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-170309-4",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170309-4"
+            },
+            {
+              "id": "ZDB-PUB-161215-24",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161215-24"
+            },
+            {
+              "id": "ZDB-FIG-170206-19",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-170206-19"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>la1110/la1110</sup>",
+            "id": "ZDB-FISH-170309-4",
+            "stage_end": "ZDB-STAGE-010723-30",
+            "stage_start": "ZDB-STAGE-010723-30"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:420adf29bcedfdb7a4db31e34e2ef980d3cc3278e2d797a546dbfe13e73344be",
+              "edge:4d9e9134e596c87c71300382c2319db40e274910efee984a3714e5805ddd12fe",
+              "edge:53bede804876ff201a45d97359a8ac07c6f8393529480e7a24d3ffa8af5bb8ce",
+              "edge:7f17bfcfce765e881f7f678dabe1ad55b84de443a077cfb1663506c150738d5e",
+              "edge:8935d186374f82e38a2fb73ed5613c271c04c6da5ea237d7d6242a1ee06339aa",
+              "edge:96afd5977366bd989dc81ec8aae2588ace7427cbacaeddedad99fbc1c2985d15"
+            ],
+            "graph_node": "evidence_record:730453581:147625",
+            "record_sha256": "5c49301eac167e6b9469f78aba7e8995be496058d891f2386ff9b010ccca9f84",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147625"
+          },
+          "record_id": "730453581"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0000028",
+            "name": "heart primordium"
+          },
+          "citations": [
+            {
+              "id": "730437405",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730437405"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-170309-4",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-170309-4"
+            },
+            {
+              "id": "ZDB-PUB-161215-24",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161215-24"
+            },
+            {
+              "id": "ZDB-FIG-170206-20",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-170206-20"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "tbx20<sup>la1110/la1110</sup>",
+            "id": "ZDB-FISH-170309-4",
+            "stage_end": "ZDB-STAGE-010723-30",
+            "stage_start": "ZDB-STAGE-010723-30"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:01e62d41437af80233c48fa9c7b0555d36b0ac20e908625a3f465fbe379bff30",
+              "edge:47b250feeb6fc837b50846abc66a1b6c031ad09fd77637ccddee2d45a634e682",
+              "edge:736ac4eb7b84f3bd3580b50e02c0b67895f78077f194ebbdea771bf2685f2632",
+              "edge:c563547c2e0c87617b1b21aaf671d0a18a092eae5adfc6eef37a4e7bd7c59f83",
+              "edge:ce6c06b7a951f8618f6ff2671e86cef08b717d51c9c69be660c66cc0721dcedc",
+              "edge:d2f44928f65c1d6b11c11d0fb91374daba9b0a6ba41291b5ebc53bcd326d8aad"
+            ],
+            "graph_node": "evidence_record:730437405:147646",
+            "record_sha256": "45f41ecb8e71e8ae7ed28fae315647bfbfe2fe47b51f8f20a431b30f613875b4",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147646"
+          },
+          "record_id": "730437405"
+        },
+        {
+          "anatomy": {
+            "id": "ZFA:0009316",
+            "name": "cardiac muscle cell"
+          },
+          "citations": [
+            {
+              "id": "730538170",
+              "role": "evidence_record",
+              "url": "https://zfin.org/730538170"
+            },
+            {
+              "id": "ZDB-GENE-000427-7",
+              "role": "gene",
+              "url": "https://zfin.org/ZDB-GENE-000427-7"
+            },
+            {
+              "id": "ZDB-FISH-171221-3",
+              "role": "fish",
+              "url": "https://zfin.org/ZDB-FISH-171221-3"
+            },
+            {
+              "id": "ZDB-PUB-161203-6",
+              "role": "publication",
+              "url": "https://zfin.org/ZDB-PUB-161203-6"
+            },
+            {
+              "id": "ZDB-FIG-171205-5",
+              "role": "figure",
+              "url": "https://zfin.org/ZDB-FIG-171205-5"
+            }
+          ],
+          "claim_type": "ZFIN phenotype annotation",
+          "fish": {
+            "display_name": "TL + MO3-tbx20",
+            "id": "ZDB-FISH-171221-3",
+            "stage_end": "ZDB-STAGE-010723-8",
+            "stage_start": "ZDB-STAGE-010723-8"
+          },
+          "gene": {
+            "id": "ZDB-GENE-000427-7",
+            "symbol": "tbx20"
+          },
+          "phenotype": {
+            "id": "PATO:0001997",
+            "name": "decreased amount",
+            "tag": "abnormal"
+          },
+          "provenance": {
+            "graph_edges": [
+              "edge:022c63b6d509c35289217bb2ea661ffc48e6f82022043f44c84e0dfc63b83dc3",
+              "edge:302c9012fb4e8b74be08c06fbf0258ee50313203bc9c5bc7145717b946f8b250",
+              "edge:918be66f51806a3c81d5c3fd19e3e924d567e42dffc8c68ba35a86991812563c",
+              "edge:afc450c0480b08562be0da20bf61a1f07db866435180e95f187b0e11e3674f92",
+              "edge:cec33ff87ad182f1b1cb705d85c93dc83cfd2b2ae369a3dc6e74ee218d6855c4",
+              "edge:e0230731f2211ce7f2b7d9c07bff59ac46493a685c47e0a9bdd4e4a7c197d3d6"
+            ],
+            "graph_node": "evidence_record:730538170:147659",
+            "record_sha256": "f85ecca692fe367ad9270b42eb3d49f418ca69c5617631489927ba63574aaafc",
+            "source_report": "phenoGeneCleanData_fish.txt",
+            "source_report_sha256": [
+              "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+            ],
+            "source_row": "147659"
+          },
+          "record_id": "730538170"
+        }
+      ],
+      "evidence_summary": {
+        "crispr_context_records": 8,
+        "disease_model_context_records": 0,
+        "figure_count": 6,
+        "publication_count": 2,
+        "record_count": 8
+      },
+      "rank": 5,
+      "retrieval": {
+        "decision": "supported",
+        "decision_semantics": "uncalibrated evidence-density heuristic; not biological probability",
+        "score": 13.972817,
+        "support_score": 0.93919
+      }
+    }
+  ],
+  "code_commit": "5ec5a45cca68089fd63f6575386c05fd62fcec1d",
+  "generated_at_utc": "2026-12-27T19:44:40.228615Z",
+  "graph": {
+    "path": "reports/evidence_graph.json",
+    "source_report_hashes": {
+      "CRISPR.txt": "e3c9583d158bdc48254abdf1725bee5c055c6c9c023c91d84fba60d3e22310bf",
+      "anatomy_item.txt": "b5d296611d1b28992f6ff7a576da45c598611de98d308bd8cbddb5ccd49de7f1",
+      "anatomy_relationship.txt": "2d4a62d37d473655bda2c3b662114117df7333b43a33cefe41227270f6179c4d",
+      "fish_model_disease.txt": "fc7ec56452c1373b92d35545a996b445ce201b4e396bcd82b5dc52fe7aba256c",
+      "genofig_fish.txt": "bb7f62cb993ab2c3bde2334c13b19c50bdbab8261a20b3e0065ced00affeb920",
+      "phenoGeneCleanData_fish.txt": "ec866d2408bb1fdc606d0e3eb2c9455926ea9b28e78d0810bc86496a8c7596e0"
+    },
+    "summary": {
+      "edge_count": 13318,
+      "node_count": 3938,
+      "node_types": {
+        "anatomy": 52,
+        "crispr_reagent": 924,
+        "disease": 16,
+        "evidence_record": 1041,
+        "figure": 447,
+        "fish": 507,
+        "gene": 273,
+        "phenotype": 89,
+        "publication": 589
+      },
+      "predicates": {
+        "affects_anatomy": 1041,
+        "has_crispr_reagent": 925,
+        "has_phenotype_annotation": 1041,
+        "illustrated_by": 1041,
+        "models_disease": 19,
+        "observed_in_fish": 1041,
+        "records_anatomy": 1041,
+        "records_figure": 1041,
+        "records_fish": 1041,
+        "records_gene": 1041,
+        "records_phenotype": 1041,
+        "records_publication": 1041,
+        "reported_in": 1964
+      }
+    }
+  },
+  "interpretation_boundary": "Cards summarize curated ZFIN annotations. They do not establish causality or experimental validation; all retrieval decisions remain heuristic until calibrated per query distribution.",
+  "query": "heart abnormal",
+  "schema_version": "1.0"
+}
