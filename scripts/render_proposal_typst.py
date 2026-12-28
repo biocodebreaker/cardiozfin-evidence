@@ -38,7 +38,7 @@ def parse_source(source: Path) -> tuple[str, str, list[tuple[str, str]], str]:
 def build_typst(title: str, subtitle: str, metadata: list[tuple[str, str]], body: str) -> str:
     metadata_rows = "\n".join(
         f'#text(size: 9.2pt, weight: "bold", fill: ink)[{typst_escape(label)}] '
-        f'#text(size: 9.2pt, fill: ink)[{typst_escape(value)}]'
+        f'#text(size: 9.2pt, fill: ink)[{typst_escape(value)}] #linebreak()'
         for label, value in metadata
     )
     return f'''#let accent = rgb("0B6673")
