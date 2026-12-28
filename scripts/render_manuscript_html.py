@@ -38,6 +38,12 @@ def is_table_separator(line: str) -> bool:
 def render(markdown: str) -> str:
     lines = markdown.splitlines()
     output: list[str] = []
+    document_title = "Scientific manuscript"
+    for candidate in lines:
+        title_match = re.match(r"^#\s+(.+)", candidate.strip())
+        if title_match:
+            document_title = html.escape(title_match.group(1), quote=True)
+            break
     index = 0
     in_ul = False
     in_ol = False
@@ -145,7 +151,7 @@ def render(markdown: str) -> str:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>CardioZFIN Evidence Feasibility Pilot</title>
+<title>{document_title}</title>
 <style>
 @page {{ size: Letter; margin: 0.8in; }}
 body {{ font-family: "Liberation Serif", Georgia, serif; font-size: 11pt; line-height: 1.22; color: #111; }}
